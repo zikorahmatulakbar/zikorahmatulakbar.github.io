@@ -1,0 +1,3 @@
+- [x] Add responsive breakpoints for tablet (1024px) and small mobile (480px)
+- [x] Improve flex properties for better wrapping
+- [x] Adjust font sizes and padding for different screen sizes
